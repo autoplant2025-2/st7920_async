@@ -1,0 +1,9 @@
+[package]
+name = "st7920_async"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+embedded-hal-async = "1.0.0"
+embedded-hal = "1.0.0"
+bytemuck = { version = "1.24.0", features = ["derive"] }
